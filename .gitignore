@@ -1,0 +1,4 @@
+models/
+data/slides/
+__pycache__/
+.DS_Store

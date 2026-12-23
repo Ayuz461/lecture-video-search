@@ -1,0 +1,14 @@
+# training and evaluation
+numpy
+torch
+scikit-learn
+# asking your own questions and recomputing the vectors
+onnxruntime
+tokenizers<1
+open_clip_torch
+torchvision
+pillow
+# rebuilding the clips from the MaViLS dataset
+pandas
+openpyxl
+pymupdf

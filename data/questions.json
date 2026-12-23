@@ -1,0 +1,5906 @@
+[
+{
+"question": "Where can MIT students get the slides with links to the readings?",
+"type": "same words",
+"clips": [
+239
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Who wrote the textbook for the climate class, and what happened to him?",
+"type": "same words",
+"clips": [
+242
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What has happened to the cost of renewable energy since 2009?",
+"type": "same words",
+"clips": [
+244
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Does MacKay's book discuss politics and policy?",
+"type": "same words",
+"clips": [
+245
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Has Europe moved faster than the US on climate policy?",
+"type": "same words",
+"clips": [
+246
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Is MacKay's book free to read online?",
+"type": "same words",
+"clips": [
+247
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What does MacKay's graph of carbon dioxide over the last thousand years look like?",
+"type": "same words",
+"clips": [
+248
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What was the carbon dioxide concentration in the atmosphere around 2020?",
+"type": "same words",
+"clips": [
+249
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Which website has updated numbers on yearly CO2 emissions, and what do they show since 2000?",
+"type": "same words",
+"clips": [
+251
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How do emissions compare between regions once you account for population?",
+"type": "same words",
+"clips": [
+253
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How much did the average American emit compared with the average Chinese person in 2000?",
+"type": "same words",
+"clips": [
+254
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How had China's greenhouse gas emissions changed by 2019?",
+"type": "same words",
+"clips": [
+255
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Which country has emitted the most greenhouse gas in total since 1850?",
+"type": "same words",
+"clips": [
+257
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why does the US have a moral responsibility to act on climate?",
+"type": "same words",
+"clips": [
+260
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why do emissions have to go up in poorer countries but down in rich ones?",
+"type": "same words",
+"clips": [
+261
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Which three areas does MIT usually focus on when it talks about climate solutions?",
+"type": "same words",
+"clips": [
+262
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why is the city scale an underrated opportunity for climate action?",
+"type": "same words",
+"clips": [
+263
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What share of people live in urban areas in different parts of the world?",
+"type": "same words",
+"clips": [
+264
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why does the class focus on cities in the United States?",
+"type": "same words",
+"clips": [
+267
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How will the Inflation Reduction Act affect cities?",
+"type": "same words",
+"clips": [
+268
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How has Bill Gates's public reputation changed over the years?",
+"type": "same words",
+"clips": [
+270
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Which article argues that the fossil fuel energy system harms Black Americans more?",
+"type": "same words",
+"clips": [
+272
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How did a student from the fossil fuel industry react to the article about race?",
+"type": "same words",
+"clips": [
+273
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What are the ground rules for discussing controversial topics in the class?",
+"type": "same words",
+"clips": [
+275
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why does reaching net zero depend on buildings and land use?",
+"type": "same words",
+"clips": [
+277
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What does decarbonization mean for how fast and how big cities must plan?",
+"type": "same words",
+"clips": [
+278
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How must planners rethink their role in decarbonization?",
+"type": "same words",
+"clips": [
+280
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What kind of logic can express rules such as waiting at a red light or never going over a speed limit?",
+"type": "same words",
+"clips": [
+407
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How can a plan that runs forever require getting to a gas station again and again?",
+"type": "same words",
+"clips": [
+415
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How does branching time treat the different futures that can follow from one state?",
+"type": "same words",
+"clips": [
+418
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What is a linear temporal logic formula made of?",
+"type": "same words",
+"clips": [
+427
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What is an example of a proposition that is true or false in each state of a traffic system?",
+"type": "same words",
+"clips": [
+428
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Does the eventually operator require getting gas more than once?",
+"type": "same words",
+"clips": [
+443
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What happens to P until W if the system stays in P forever and W never comes?",
+"type": "same words",
+"clips": [
+444
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How can you express next in PDDL3 when it has no such operator?",
+"type": "same words",
+"clips": [
+471
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How do you get from a problem with temporally extended goals to a plan?",
+"type": "same words",
+"clips": [
+475
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What does the progression algorithm do when you plan directly from PDDL?",
+"type": "same words",
+"clips": [
+476
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "When does an infinite sequence of states get accepted by a Buchi automaton?",
+"type": "same words",
+"clips": [
+489
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How does the automaton for eventually always move from its first state to its second?",
+"type": "same words",
+"clips": [
+494
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What are derived predicates, and how do they avoid making a new copy of every action?",
+"type": "same words",
+"clips": [
+496
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Do derived predicates appear in the preconditions or in the effects of an action?",
+"type": "same words",
+"clips": [
+497
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What is the difference between preferences and goals in planning?",
+"type": "same words",
+"clips": [
+499
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How do you count how many times a preference was violated in PDDL3?",
+"type": "same words",
+"clips": [
+503
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What is a basic desire formula in the cooking dinner example?",
+"type": "same words",
+"clips": [
+505
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How do weights show that I would rather cook than order takeout?",
+"type": "same words",
+"clips": [
+506
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What do general preference formulas let you combine?",
+"type": "same words",
+"clips": [
+507
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What are the levels in the hierarchy of preference formulas?",
+"type": "same words",
+"clips": [
+511
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What do the human eye and the first camera obscura have in common in how they form an image?",
+"type": "same words",
+"clips": [
+518
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why do your eyes have to adapt when you stand inside a camera obscura?",
+"type": "same words",
+"clips": [
+519
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "In a pinhole camera, why does light from one point land at only one spot on the sensor?",
+"type": "same words",
+"clips": [
+521
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why does the picture behind a pinhole come out upside down?",
+"type": "same words",
+"clips": [
+522
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why is a camera model whose image is not flipped equivalent to the physical one?",
+"type": "same words",
+"clips": [
+524
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Which two basic projection models will be covered, and which book describes the others?",
+"type": "same words",
+"clips": [
+525
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How does projecting with parallel light rays differ from projecting through a focal point?",
+"type": "same words",
+"clips": [
+526
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "When does a perspective camera behave almost like an orthographic one?",
+"type": "same words",
+"clips": [
+528
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why do the drawings of the projection leave out the y axis?",
+"type": "same words",
+"clips": [
+533
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How do the camera axes and the image axes line up in orthographic projection?",
+"type": "same words",
+"clips": [
+534
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "In orthographic projection, how does the 3D x value of a point relate to its x value on screen?",
+"type": "same words",
+"clips": [
+536
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Which coordinate is thrown away in orthographic projection, and what is the principal axis?",
+"type": "same words",
+"clips": [
+537
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How do you write orthographic projection as a two by three matrix?",
+"type": "same words",
+"clips": [
+538
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What is the principal axis perpendicular to in the perspective camera model?",
+"type": "same words",
+"clips": [
+544
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How do you get image coordinates from a 3D point using the focal length and the depth?",
+"type": "same words",
+"clips": [
+548
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What does the three by four camera matrix with the focal length on its diagonal look like?",
+"type": "same words",
+"clips": [
+549
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why do homogeneous coordinates turn perspective projection into a linear operation?",
+"type": "same words",
+"clips": [
+551
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why is the focal length usually measured in pixels?",
+"type": "same words",
+"clips": [
+552
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why does a camera model need a principal point?",
+"type": "same words",
+"clips": [
+554
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What is the full perspective projection equation once the principal point and separate focal lengths are included?",
+"type": "same words",
+"clips": [
+557
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why is it useful to merge the intrinsic and extrinsic camera matrices into one?",
+"type": "same words",
+"clips": [
+563
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How do you build the matrix that takes world coordinates directly to the screen?",
+"type": "same words",
+"clips": [
+564
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "With a full rank four by four projection matrix, what does the last coordinate of the result tell you?",
+"type": "same words",
+"clips": [
+566
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How can you go back from a pixel to its 3D point if you know the inverse depth?",
+"type": "same words",
+"clips": [
+567
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What formula is used to model radial lens distortion?",
+"type": "same words",
+"clips": [
+570
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "In a payment channel, how do Alice's and Bob's copies of the commitment transaction differ?",
+"type": "same words",
+"clips": [
+663
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How can two people create a shared public key without knowing each other's private keys?",
+"type": "same words",
+"clips": [
+674
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How do old Bitcoin nodes treat the check sequence verify opcode after the soft fork?",
+"type": "same words",
+"clips": [
+681
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why do you have to remember old revoked keys in a payment channel?",
+"type": "same words",
+"clips": [
+685
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "When did lots of altcoins start appearing?",
+"type": "same words",
+"clips": [
+691
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What website let people create their own cryptocurrency without programming?",
+"type": "same words",
+"clips": [
+692
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why is an exchange's computer such a tempting target for insiders and hackers?",
+"type": "same words",
+"clips": [
+697
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "In the hashed time lock transaction that Bob holds, how long must he wait and who gets the seven coins?",
+"type": "same words",
+"clips": [
+700
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What is the difference between a relative and an absolute time lock?",
+"type": "same words",
+"clips": [
+701
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "When would Alice ever take the money that should have gone to Bob?",
+"type": "same words",
+"clips": [
+702
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How is a cross chain swap similar to a routed Lightning payment?",
+"type": "same words",
+"clips": [
+703
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What is Dogecoin missing that makes cross chain swaps hard?",
+"type": "same words",
+"clips": [
+705
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Do altcoins copy code from Bitcoin, or does it go the other way?",
+"type": "same words",
+"clips": [
+706
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why does it still make sense to forward the payment to Alice when Bob knows she already has the secret?",
+"type": "same words",
+"clips": [
+709
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "In a cross chain swap, why might you have to watch a blockchain that you are not using yourself?",
+"type": "same words",
+"clips": [
+719
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How is paying Carol in a different coin like using a credit card in another country?",
+"type": "same words",
+"clips": [
+720
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why doesn't posting every order on the blockchain scale?",
+"type": "same words",
+"clips": [
+724
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How can miners cheat traders by changing the order of trades?",
+"type": "same words",
+"clips": [
+726
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Which network do most decentralized exchanges run on today?",
+"type": "same words",
+"clips": [
+727
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How do payment channels reduce the risk of an exchange running off with your coins?",
+"type": "same words",
+"clips": [
+729
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How would an exchange work if it only matched buyers with sellers and they traded directly?",
+"type": "same words",
+"clips": [
+730
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Where would an exchange get coins of its own if customers no longer deposit them?",
+"type": "same words",
+"clips": [
+733
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Does it matter whether the one running the order book is also the counterparty?",
+"type": "same words",
+"clips": [
+737
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What can an exchange do if a matched trader disappears before trading?",
+"type": "same words",
+"clips": [
+741
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why can't you post a trade on Bitcoin that just anyone can fill?",
+"type": "same words",
+"clips": [
+742
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How does spoofing happen when bids and offers are not executable?",
+"type": "same words",
+"clips": [
+744
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What would trading look like with no central order book and no central counterparty?",
+"type": "same words",
+"clips": [
+746
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What problems remain before cross chain swaps become a real trading platform?",
+"type": "same words",
+"clips": [
+750
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Which exchange owner treated the exchange wallet as his own bank account?",
+"type": "same words",
+"clips": [
+755
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Does the lecturer think we need many different altcoins that act like money?",
+"type": "same words",
+"clips": [
+758
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why can't a computer store pi exactly when training a neural network?",
+"type": "same words",
+"clips": [
+760
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why is a function that reacts strongly to tiny input changes hard to optimize?",
+"type": "same words",
+"clips": [
+761
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Which two topics does the talk on numerical computation plan to cover?",
+"type": "same words",
+"clips": [
+762
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How is optimization in deep learning different from how a pure mathematician sees it?",
+"type": "same words",
+"clips": [
+773
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How does curvature tell you how well gradient descent will do?",
+"type": "same words",
+"clips": [
+778
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How do the eigenvalues determine the second derivative in a given direction?",
+"type": "same words",
+"clips": [
+787
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "What does a second order approximation suggest when the curvature is negative, and why is it wrong?",
+"type": "same words",
+"clips": [
+788
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How can a Taylor expansion predict the loss after one gradient descent step?",
+"type": "same words",
+"clips": [
+789
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "What is the best step size for gradient descent in terms of the gradient and the Hessian?",
+"type": "same words",
+"clips": [
+790
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How does the Lagrangian deal with constraints when you optimize a function?",
+"type": "same words",
+"clips": [
+797
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "What happens when a number is too big for a 32 bit float?",
+"type": "same words",
+"clips": [
+806
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How can the sigmoid function end up returning exactly zero in code?",
+"type": "same words",
+"clips": [
+807
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why does adding a tiny number to 1 sometimes change what argmax returns?",
+"type": "same words",
+"clips": [
+812
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How can subtracting two numbers give a negative result when the maths says it must be positive?",
+"type": "same words",
+"clips": [
+818
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Which way of computing the variance is numerically unstable?",
+"type": "same words",
+"clips": [
+819
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why should the log of exp of x be simplified to x in code?",
+"type": "same words",
+"clips": [
+822
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How do you implement a numerically stable log sum exp?",
+"type": "same words",
+"clips": [
+830
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why can the exp of the maximum be pulled out of the sum in the log sum exp proof?",
+"type": "same words",
+"clips": [
+832
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why can't the stabilized log sum exp overflow after the maximum is subtracted?",
+"type": "same words",
+"clips": [
+834
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "After subtracting the max, what guarantees that the sum inside the logarithm never becomes zero?",
+"type": "same words",
+"clips": [
+835
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Should I write my own softmax or use the one in the library?",
+"type": "same words",
+"clips": [
+837
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "What mistake do many frameworks make when they compute cross entropy from a softmax?",
+"type": "same words",
+"clips": [
+841
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "What does it mean if the loss goes flat after I increase the learning rate?",
+"type": "same words",
+"clips": [
+842
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why might GAN code look fine with a small learning rate but break with a large one?",
+"type": "same words",
+"clips": [
+844
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Where does the air come from when we speak, and how does it get blocked?",
+"type": "same words",
+"clips": [
+1043
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is the International Phonetic Alphabet for?",
+"type": "same words",
+"clips": [
+1047
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Why is the sound at the start of year written with a j in phonetic symbols?",
+"type": "same words",
+"clips": [
+1057
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is the glottis and what happens when you close it?",
+"type": "same words",
+"clips": [
+1060
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How do you produce an H sound?",
+"type": "same words",
+"clips": [
+1062
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How is the ch sound made?",
+"type": "same words",
+"clips": [
+1064
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How do researchers find out where the tongue touches inside the mouth?",
+"type": "same words",
+"clips": [
+1067
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How can you feel the difference between S and Z with a hand on your throat?",
+"type": "same words",
+"clips": [
+1071
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What do your vocal folds do when you say Z?",
+"type": "same words",
+"clips": [
+1072
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What happens to your vocal cords when you whisper?",
+"type": "same words",
+"clips": [
+1074
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What does Polish do to a G at the end of a word?",
+"type": "same words",
+"clips": [
+1081
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is the general rule behind G turning into K in Polish?",
+"type": "same words",
+"clips": [
+1083
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Why can you hold an S for as long as you like but not a B?",
+"type": "same words",
+"clips": [
+1084
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which three properties are used to classify consonants?",
+"type": "same words",
+"clips": [
+1092
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What happens to the N sound if you hold your nose?",
+"type": "same words",
+"clips": [
+1095
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What does lowering the velum do when you make an N?",
+"type": "same words",
+"clips": [
+1096
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Can English words start with the sound at the end of song?",
+"type": "same words",
+"clips": [
+1100
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What does a bilabial fricative sound like?",
+"type": "same words",
+"clips": [
+1103
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How is the Japanese F different from the English F?",
+"type": "same words",
+"clips": [
+1104
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which sound at the end of the name Bach does English not have?",
+"type": "same words",
+"clips": [
+1106
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How is a dental stop different from an alveolar stop?",
+"type": "same words",
+"clips": [
+1114
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which language in the problem set has a uvular stop in its own name?",
+"type": "same words",
+"clips": [
+1124
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which languages pronounce R as a uvular sound?",
+"type": "same words",
+"clips": [
+1125
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which languages make sounds with the back of the tongue against the back of the throat?",
+"type": "same words",
+"clips": [
+1128
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is a glide, and how is a W related to a vowel?",
+"type": "same words",
+"clips": [
+1132
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What do your lips and tongue do as you go from ee to ooh?",
+"type": "same words",
+"clips": [
+1147
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which vowels are back vowels, and which are rounded?",
+"type": "same words",
+"clips": [
+1149
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is a schwa, and how is it different from the wedge vowel?",
+"type": "same words",
+"clips": [
+1159
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which readings by Maxwell and about the Maxwellians were assigned?",
+"type": "same words",
+"clips": [
+1167
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How far back in time does the physics history class begin?",
+"type": "same words",
+"clips": [
+1170
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How would researchers from 200 years ago react to the idea that the world is particles in a vacuum?",
+"type": "same words",
+"clips": [
+1176
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "When was the word scientist invented?",
+"type": "same words",
+"clips": [
+1179
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Who was one of the most famous natural philosophers of the 19th century and had a remarkable personal story?",
+"type": "same words",
+"clips": [
+1184
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Who took over the Royal Institution after Davy retired?",
+"type": "same words",
+"clips": [
+1188
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How did Faraday's religion shape his belief that forces can turn into each other?",
+"type": "same words",
+"clips": [
+1189
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why were public science lectures popular with people trying to climb the social ladder?",
+"type": "same words",
+"clips": [
+1193
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How did scientists spread their results in the early 1800s?",
+"type": "same words",
+"clips": [
+1194
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "When did professional science meetings begin in Britain?",
+"type": "same words",
+"clips": [
+1195
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why did people think that light needs a medium to travel through?",
+"type": "same words",
+"clips": [
+1200
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How does the density of field lines change as you move away from a charge?",
+"type": "same words",
+"clips": [
+1207
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How did Faraday's lines of force fit with Coulomb's inverse square law?",
+"type": "same words",
+"clips": [
+1208
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What happens to polarized light when it passes through a magnetic field?",
+"type": "same words",
+"clips": [
+1214
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What did Faraday propose instead of action at a distance?",
+"type": "same words",
+"clips": [
+1218
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why did governments in the 1800s start to see value in electrical science?",
+"type": "same words",
+"clips": [
+1223
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How much mathematics did Faraday know?",
+"type": "same words",
+"clips": [
+1225
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What kind of engineering work were Thomson and Maxwell involved in?",
+"type": "same words",
+"clips": [
+1229
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What is the difference between a scalar field like temperature and a vector field?",
+"type": "same words",
+"clips": [
+1236
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Who invented the curl operator, and at what stage of his life?",
+"type": "same words",
+"clips": [
+1242
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why did Thomson think that the ether was an elastic material?",
+"type": "same words",
+"clips": [
+1244
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What did Thomson tell his audience in Baltimore?",
+"type": "same words",
+"clips": [
+1245
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What is the mechanical worldview in physics?",
+"type": "same words",
+"clips": [
+1247
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How did Maxwell picture a magnetic disturbance travelling, using gears and straps?",
+"type": "same words",
+"clips": [
+1251
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Did all the Maxwellians agree that the ether models were useful?",
+"type": "same words",
+"clips": [
+1263
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why is the potential written as psi in Maxwell but as phi today?",
+"type": "same words",
+"clips": [
+1268
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Was ether just a word for something scientists did not understand?",
+"type": "same words",
+"clips": [
+1273
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How is the story of the ether similar to our situation with the standard model today?",
+"type": "same words",
+"clips": [
+1274
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why did critics in Newton's time find action at a distance occult?",
+"type": "same words",
+"clips": [
+1279
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Until when did physicists insist that action at a distance is always bad?",
+"type": "same words",
+"clips": [
+1283
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "In what order does the lecture build up from Markov chains to decision processes?",
+"type": "same words",
+"clips": [
+1403
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How are MDPs extended to continuous control, like making an octopus swim?",
+"type": "same words",
+"clips": [
+1406
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What is a bandit problem?",
+"type": "same words",
+"clips": [
+1407
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "In a Markov process, what does the probability of the next state depend on?",
+"type": "same words",
+"clips": [
+1410
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What can you do if the transition probabilities change over time?",
+"type": "same words",
+"clips": [
+1422
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What do you add to a Markov chain to get a Markov reward process?",
+"type": "same words",
+"clips": [
+1424
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Does the reward function describe the immediate reward or the total reward?",
+"type": "same words",
+"clips": [
+1425
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Why do we add up the rewards along a whole sequence, like minus two, minus two, plus ten?",
+"type": "same words",
+"clips": [
+1427
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Is uncertainty about the future a good reason to discount rewards?",
+"type": "same words",
+"clips": [
+1432
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Do humans and animals discount future rewards exponentially?",
+"type": "same words",
+"clips": [
+1436
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What return do sample episodes of the student chain give with a discount of one half?",
+"type": "same words",
+"clips": [
+1442
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What is the intuition behind the Bellman equation for a robot that gets ten points right away?",
+"type": "same words",
+"clips": [
+1451
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do you split the return into the first reward and the discounted rest?",
+"type": "same words",
+"clips": [
+1452
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Which law about expectations is used to derive the Bellman equation?",
+"type": "same words",
+"clips": [
+1453
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How is the Bellman equation written with matrices and vectors?",
+"type": "same words",
+"clips": [
+1464
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Can you solve a small Markov reward process directly by inverting a matrix?",
+"type": "same words",
+"clips": [
+1469
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What changes in the transition matrix once actions are added?",
+"type": "same words",
+"clips": [
+1472
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "In the student example, what is random about going to the pub?",
+"type": "same words",
+"clips": [
+1475
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Why do rewards not appear in the definition of a policy?",
+"type": "same words",
+"clips": [
+1478
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How does the Bellman diagram change if you start from an action instead of a state?",
+"type": "same words",
+"clips": [
+1492
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do you write action values recursively by looking two steps ahead?",
+"type": "same words",
+"clips": [
+1496
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "When can we say that one policy is better than another?",
+"type": "same words",
+"clips": [
+1525
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Can there be more than one optimal policy?",
+"type": "same words",
+"clips": [
+1527
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What can you do when your MDP is an imperfect model of the real world?",
+"type": "same words",
+"clips": [
+1547
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How can uncertainty about the dynamics be made part of the state itself?",
+"type": "same words",
+"clips": [
+1548
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Does maximizing expected reward take risk or variance into account?",
+"type": "same words",
+"clips": [
+1550
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What is the open question about designing rewards that match what humans want?",
+"type": "same words",
+"clips": [
+1559
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How can you handle problems with no discounting by using the average reward?",
+"type": "same words",
+"clips": [
+1562
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Does everyone on the team need to know what you call your product backlog and your tasks?",
+"type": "same words",
+"clips": [
+1928
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What is the first value in the agile manifesto?",
+"type": "same words",
+"clips": [
+1930
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What does the picture of puppies carrying a stick say about teamwork?",
+"type": "same words",
+"clips": [
+1931
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What are the four stages of team development?",
+"type": "same words",
+"clips": [
+1934
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "In which stage does a team avoid its problems and get little real work done?",
+"type": "same words",
+"clips": [
+1935
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "In which stage do team members start to express their disagreement?",
+"type": "same words",
+"clips": [
+1936
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How do you know that your team is performing as an efficient unit?",
+"type": "same words",
+"clips": [
+1938
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Does the instructor expect student teams to become fully efficient by the end of the semester?",
+"type": "same words",
+"clips": [
+1939
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Why might students not want to admit that their team disagrees?",
+"type": "same words",
+"clips": [
+1942
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How did arguing over conflicting ideas help one team choose its game?",
+"type": "same words",
+"clips": [
+1948
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Does every team member have to contribute to the design of the game?",
+"type": "same words",
+"clips": [
+1950
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How can you motivate a teammate who is not participating?",
+"type": "same words",
+"clips": [
+1952
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How does being on a team affect how people feel about themselves?",
+"type": "same words",
+"clips": [
+1954
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "When does it work to let people pick their own tasks instead of assigning them?",
+"type": "same words",
+"clips": [
+1955
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How well do you need to know your teammates to trust them?",
+"type": "same words",
+"clips": [
+1959
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What is the problem with using email as a team's main way to communicate?",
+"type": "same words",
+"clips": [
+1965
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What did the survey of distributed agile teams find about having a one team mindset?",
+"type": "same words",
+"clips": [
+1967
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How do distributed teams keep up frequent interaction when people work from home?",
+"type": "same words",
+"clips": [
+1968
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What do people talk about in a daily stand up?",
+"type": "same words",
+"clips": [
+1969
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How long should a daily stand up take?",
+"type": "same words",
+"clips": [
+1970
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How can a student team plan time to work side by side when they can't always be together?",
+"type": "same words",
+"clips": [
+1971
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What is an agile retrospective?",
+"type": "same words",
+"clips": [
+1975
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How should a team schedule its sprint meetings so that everyone can attend?",
+"type": "same words",
+"clips": [
+1977
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Which two ways of describing languages does the course want to prove equivalent?",
+"type": "same words",
+"clips": [
+1982
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Which closure property of regular languages was finished last time and which one was left open?",
+"type": "same words",
+"clips": [
+1984
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What must a machine for the concatenation of two regular languages accept?",
+"type": "same words",
+"clips": [
+1986
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How many next steps can a nondeterministic machine have at each point?",
+"type": "same words",
+"clips": [
+1992
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Are empty string transitions essential to nondeterminism or just convenient?",
+"type": "same words",
+"clips": [
+1993
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "If some nondeterministic branches accept and others reject, which one wins?",
+"type": "same words",
+"clips": [
+1994
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Which states can the example NFA be in after it reads a second a?",
+"type": "same words",
+"clips": [
+2002
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What does the example NFA do on the input aba?",
+"type": "same words",
+"clips": [
+2003
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What are the five components in the formal definition of an NFA?",
+"type": "same words",
+"clips": [
+2011
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How is nondeterminism like forking threads in a parallel program?",
+"type": "same words",
+"clips": [
+2016
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Why is it useful to turn an NFA into a DFA that accepts the same strings?",
+"type": "same words",
+"clips": [
+2021
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "When an NFA is turned into a DFA, which subset of states does the DFA move to next?",
+"type": "same words",
+"clips": [
+2028
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Which subsets become accepting states when you turn an NFA into a DFA?",
+"type": "same words",
+"clips": [
+2029
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How does nondeterminism make the proof of closure under union almost effortless?",
+"type": "same words",
+"clips": [
+2034
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do you put two DFAs together into one NFA that recognizes their union?",
+"type": "same words",
+"clips": [
+2035
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How does the union machine keep track of both original automata while it reads the input?",
+"type": "same words",
+"clips": [
+2037
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How are two machines joined to recognize the concatenation of their languages?",
+"type": "same words",
+"clips": [
+2041
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Why do epsilon transitions fix the problem with joining two automata for concatenation?",
+"type": "same words",
+"clips": [
+2043
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How does the machine know where to split the string between the two languages?",
+"type": "same words",
+"clips": [
+2045
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What does it mean for an input to be in the star of a language?",
+"type": "same words",
+"clips": [
+2048
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Why does recognizing A star mean starting the original machine over again?",
+"type": "same words",
+"clips": [
+2050
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do you decide where to cut the input when recognizing the star of a language?",
+"type": "same words",
+"clips": [
+2051
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Once the original machine accepts, what two options does the star machine have?",
+"type": "same words",
+"clips": [
+2052
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Why does the star construction have trouble with the empty string?",
+"type": "same words",
+"clips": [
+2053
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How does adding a new start state fix the star construction?",
+"type": "same words",
+"clips": [
+2056
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What is the difference between an atomic and a composite regular expression?",
+"type": "same words",
+"clips": [
+2061
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do you build an NFA for the string ab from the NFAs for a and for b?",
+"type": "same words",
+"clips": [
+2068
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What is the last step when converting the star of a union ab into an NFA?",
+"type": "same words",
+"clips": [
+2071
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Where do I download the presentation for this course?",
+"type": "reworded",
+"clips": [
+239
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Who was the British author of the main course book?",
+"type": "reworded",
+"clips": [
+242
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Are wind and solar cheaper than they used to be?",
+"type": "reworded",
+"clips": [
+244
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Is the book more about engineering than about government?",
+"type": "reworded",
+"clips": [
+245
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Which side of the Atlantic is ahead on climate laws?",
+"type": "reworded",
+"clips": [
+246
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Do I have to buy the course book?",
+"type": "reworded",
+"clips": [
+247
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What picture shows pollution being flat for centuries and then shooting up?",
+"type": "reworded",
+"clips": [
+248
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How high is the level of greenhouse gas in the air now?",
+"type": "reworded",
+"clips": [
+249
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Where can I find recent statistics on yearly pollution?",
+"type": "reworded",
+"clips": [
+251
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Which parts of the world pollute most per head?",
+"type": "reworded",
+"clips": [
+253
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "At the start of the century, how many times more did someone in the US pollute than someone in China?",
+"type": "reworded",
+"clips": [
+254
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Who is the biggest polluter in recent years?",
+"type": "reworded",
+"clips": [
+255
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Which nation is most to blame when you add up all the years since the industrial age?",
+"type": "reworded",
+"clips": [
+257
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why should Americans do more than others?",
+"type": "reworded",
+"clips": [
+260
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Is it fair to ask developing nations to cut back?",
+"type": "reworded",
+"clips": [
+261
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What does the university normally discuss when it comes to solutions?",
+"type": "reworded",
+"clips": [
+262
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What can local governments do that national ones cannot?",
+"type": "reworded",
+"clips": [
+263
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Where does most of humanity live, in towns or in the countryside?",
+"type": "reworded",
+"clips": [
+264
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why not study towns in other places?",
+"type": "reworded",
+"clips": [
+267
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What does the big new American climate law mean for local governments?",
+"type": "reworded",
+"clips": [
+268
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Is the founder of Microsoft seen as a hero or a villain?",
+"type": "reworded",
+"clips": [
+270
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Is there a link between energy and racial injustice?",
+"type": "reworded",
+"clips": [
+272
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Was anyone upset by the reading about injustice?",
+"type": "reworded",
+"clips": [
+273
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Can students disagree with each other about sensitive issues?",
+"type": "reworded",
+"clips": [
+275
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Why do houses and roads matter for cutting pollution?",
+"type": "reworded",
+"clips": [
+277
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "Will planners have to work faster?",
+"type": "reworded",
+"clips": [
+278
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "What is the new job of a planner in the energy transition?",
+"type": "reworded",
+"clips": [
+280
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "How can I formally write rules like stopping at traffic signals and refuelling someday?",
+"type": "reworded",
+"clips": [
+407
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How do I say that something must keep happening over and over without end?",
+"type": "reworded",
+"clips": [
+415
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Is there a view of time where many outcomes are considered at once, like a tree?",
+"type": "reworded",
+"clips": [
+418
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What are the building blocks of these statements about sequences?",
+"type": "reworded",
+"clips": [
+427
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What is a sample fact about a car or a signal that can hold at a given moment?",
+"type": "reworded",
+"clips": [
+428
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "If I only ask for something to happen someday, is one time enough?",
+"type": "reworded",
+"clips": [
+443
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Is it a problem if the first condition holds forever but the second never arrives?",
+"type": "reworded",
+"clips": [
+444
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How do I refer to the very following step in the planning language if the keyword is missing?",
+"type": "reworded",
+"clips": [
+471
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What are the stages of turning long term goals into something a planner can solve?",
+"type": "reworded",
+"clips": [
+475
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Is there a way to skip the automaton and let the planner check the goal as it goes?",
+"type": "reworded",
+"clips": [
+476
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How does an endless run count as valid for this type of machine?",
+"type": "reworded",
+"clips": [
+489
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Can you explain the two state machine that waits and then insists on a condition from then on?",
+"type": "reworded",
+"clips": [
+494
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How can I avoid an explosion in the number of operators when encoding the machine?",
+"type": "reworded",
+"clips": [
+496
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Where do the automatically computed facts show up in an operator?",
+"type": "reworded",
+"clips": [
+497
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What if some wishes are nice to have but not required?",
+"type": "reworded",
+"clips": [
+499
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How does the language report that a soft wish was not met?",
+"type": "reworded",
+"clips": [
+503
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "What is the simplest building block for a wish, such as making a meal?",
+"type": "reworded",
+"clips": [
+505
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How can I rank making food at home above getting delivery?",
+"type": "reworded",
+"clips": [
+506
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How can I say that I would be happy with either of two wishes?",
+"type": "reworded",
+"clips": [
+507
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "Can you summarize the layers used to describe what a user would like?",
+"type": "reworded",
+"clips": [
+511
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "How is our vision similar to the earliest photographic devices?",
+"type": "reworded",
+"clips": [
+518
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why can you hardly make out anything at first inside a giant walk in pinhole box?",
+"type": "reworded",
+"clips": [
+519
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why does each ray entering the box strike just a single place on the back wall?",
+"type": "reworded",
+"clips": [
+521
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why is the picture flipped on the wall of the box?",
+"type": "reworded",
+"clips": [
+522
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Is it fair to pretend that the picture forms in front of the lens so that it looks the right way up?",
+"type": "reworded",
+"clips": [
+524
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What types of camera geometry are going to be taught, and what should I read for the rest?",
+"type": "reworded",
+"clips": [
+525
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What separates a model with side by side rays from one where all rays meet?",
+"type": "reworded",
+"clips": [
+526
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "When can I ignore perspective, for example with a strong zoom?",
+"type": "reworded",
+"clips": [
+528
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why is one of the three dimensions missing from the pictures on the slide?",
+"type": "reworded",
+"clips": [
+533
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Do the two frames of reference share their directions when there is no perspective?",
+"type": "reworded",
+"clips": [
+534
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "If there is no perspective, does the sideways position of an object change when it is drawn on the picture?",
+"type": "reworded",
+"clips": [
+536
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What information about depth is lost when all rays are parallel?",
+"type": "reworded",
+"clips": [
+537
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What is the simple linear map that just ignores depth?",
+"type": "reworded",
+"clips": [
+538
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What is the name of the line at a right angle to the picture surface?",
+"type": "reworded",
+"clips": [
+544
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How does distance shrink objects in the picture mathematically?",
+"type": "reworded",
+"clips": [
+548
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What does the matrix that hides the division by depth look like?",
+"type": "reworded",
+"clips": [
+549
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How does an extra coordinate make everything a single matrix product?",
+"type": "reworded",
+"clips": [
+551
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Which unit should the zoom parameter have if I want positions on the sensor grid?",
+"type": "reworded",
+"clips": [
+552
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Why would we shift the origin of the picture?",
+"type": "reworded",
+"clips": [
+554
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What is the complete formula with separate zooms, skew and shift?",
+"type": "reworded",
+"clips": [
+557
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Is it faster to combine the internal settings and the pose of the camera in one step?",
+"type": "reworded",
+"clips": [
+563
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How do I map a location in the room straight to the display?",
+"type": "reworded",
+"clips": [
+564
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "What is stored in the extra entry after mapping with the square matrix?",
+"type": "reworded",
+"clips": [
+566
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Can I recover where something is in space from one picture if I already know how far away it is?",
+"type": "reworded",
+"clips": [
+567
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "How do we correct for straight lines that look curved because of the glass?",
+"type": "reworded",
+"clips": [
+570
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "Do both partners hold the same paperwork when they share funds off chain?",
+"type": "reworded",
+"clips": [
+663
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How do we make a joint address that neither of us can spend from alone?",
+"type": "reworded",
+"clips": [
+674
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What did outdated software think of the new timing rule after the upgrade?",
+"type": "reworded",
+"clips": [
+681
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What secrets must I keep to punish someone who uses an outdated balance?",
+"type": "reworded",
+"clips": [
+685
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "In which year did copycat coins become popular?",
+"type": "reworded",
+"clips": [
+691
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Was there a service for launching your own token from a menu?",
+"type": "reworded",
+"clips": [
+692
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why is it risky that one machine holds millions of dollars?",
+"type": "reworded",
+"clips": [
+697
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Who gets paid, and after what delay, when Bob publishes his version?",
+"type": "reworded",
+"clips": [
+700
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What is the difference between waiting from now and waiting until a fixed date?",
+"type": "reworded",
+"clips": [
+701
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Which output is only claimed when someone cheats?",
+"type": "reworded",
+"clips": [
+702
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Is trading between two networks just like sending money through a middleman?",
+"type": "reworded",
+"clips": [
+703
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Which upgrades does the dog themed coin need first?",
+"type": "reworded",
+"clips": [
+705
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Who borrows features from whom, the big network or the small ones?",
+"type": "reworded",
+"clips": [
+706
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "If I already know that the receiver has the password, why bother with the condition?",
+"type": "reworded",
+"clips": [
+709
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Do I need to monitor somebody else's network when my payment passes through it?",
+"type": "reworded",
+"clips": [
+719
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What travel situation is like spending one currency while the shop receives another?",
+"type": "reworded",
+"clips": [
+720
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why is it a bad idea to record all bids publicly on the ledger?",
+"type": "reworded",
+"clips": [
+724
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Can the people who assemble blocks jump ahead of others?",
+"type": "reworded",
+"clips": [
+726
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Where can I find trading platforms with no company in charge at the moment?",
+"type": "reworded",
+"clips": [
+727
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Can I trade on a platform without trusting it to keep my money safe?",
+"type": "reworded",
+"clips": [
+729
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What if the platform only introduces traders to each other?",
+"type": "reworded",
+"clips": [
+730
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How could a platform raise its own money to trade against users?",
+"type": "reworded",
+"clips": [
+733
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Should the matchmaker and the dealer be separate?",
+"type": "reworded",
+"clips": [
+737
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "What if the other side vanishes after we have been paired?",
+"type": "reworded",
+"clips": [
+741
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Can strangers take my offer without talking to me first?",
+"type": "reworded",
+"clips": [
+742
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "How do people post fake offers that they never intend to honor?",
+"type": "reworded",
+"clips": [
+744
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Could trading run as a peer to peer mesh, and what would make it unfair?",
+"type": "reworded",
+"clips": [
+746
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Is the technology for swapping between networks ready for real use?",
+"type": "reworded",
+"clips": [
+750
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Who spent his customers' money and admitted it in a post online?",
+"type": "reworded",
+"clips": [
+755
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Is there really a need for so many kinds of digital money?",
+"type": "reworded",
+"clips": [
+758
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "Why do numbers with endless decimals get approximated on a GPU?",
+"type": "reworded",
+"clips": [
+760
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why do tiny nudges make searching for the best point difficult?",
+"type": "reworded",
+"clips": [
+761
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "What will this talk about computers and numbers go over?",
+"type": "reworded",
+"clips": [
+762
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Do practitioners care about finding the true minimum, or is getting lower good enough?",
+"type": "reworded",
+"clips": [
+773
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How does the bend of a surface affect how much a downhill step pays off?",
+"type": "reworded",
+"clips": [
+778
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How much is a vector stretched depending on which way it points relative to the main axes of the Hessian?",
+"type": "reworded",
+"clips": [
+787
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "If the surface bends downward, would theory let us walk forever?",
+"type": "reworded",
+"clips": [
+788
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Can I estimate in advance how much one update will lower the error?",
+"type": "reworded",
+"clips": [
+789
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Is there a formula for the ideal learning rate?",
+"type": "reworded",
+"clips": [
+790
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How do I turn rules that a solution must satisfy into a penalty?",
+"type": "reworded",
+"clips": [
+797
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "What do I get when a value exceeds what single precision can hold?",
+"type": "reworded",
+"clips": [
+806
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "When does an activation that should be tiny but positive turn into nothing?",
+"type": "reworded",
+"clips": [
+807
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How can losing small digits lead to picking the wrong winner in a list?",
+"type": "reworded",
+"clips": [
+812
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why might a quantity that I proved to be above zero come out below zero on a machine?",
+"type": "reworded",
+"clips": [
+818
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Is it safe to calculate spread as the mean of squares minus the square of the mean?",
+"type": "reworded",
+"clips": [
+819
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Which redundant pair of operations should I cancel out by hand?",
+"type": "reworded",
+"clips": [
+822
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How is the trick of pulling out the largest entry coded?",
+"type": "reworded",
+"clips": [
+830
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why is the trick of taking out the biggest entry mathematically the same as the original?",
+"type": "reworded",
+"clips": [
+832
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Why are huge values no longer a danger after shifting everything down?",
+"type": "reworded",
+"clips": [
+834
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Could all the terms still vanish after shifting by the largest one?",
+"type": "reworded",
+"clips": [
+835
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Is it a good idea to code the classification output layer by hand?",
+"type": "reworded",
+"clips": [
+837
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Should the loss take probabilities or the raw scores before normalization?",
+"type": "reworded",
+"clips": [
+841
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "My training error stays constant when I take bigger steps, so what is wrong?",
+"type": "reworded",
+"clips": [
+842
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "Could poor numerical precision make an adversarial model look sensitive to its settings?",
+"type": "reworded",
+"clips": [
+844
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "How do we make noise when talking?",
+"type": "reworded",
+"clips": [
+1043
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Is there a standard way to write down speech from any language?",
+"type": "reworded",
+"clips": [
+1047
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Why is the symbol for the first sound in yes confusing for English speakers?",
+"type": "reworded",
+"clips": [
+1057
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is the opening low in the throat that can shut completely?",
+"type": "reworded",
+"clips": [
+1060
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which consonant is just breath rubbing past the throat?",
+"type": "reworded",
+"clips": [
+1062
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which consonant starts like a T and then slides off?",
+"type": "reworded",
+"clips": [
+1064
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What trick with coloring shows where the tongue makes contact?",
+"type": "reworded",
+"clips": [
+1067
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How can I check whether a consonant is voiced?",
+"type": "reworded",
+"clips": [
+1071
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What vibrates like a reed when we talk?",
+"type": "reworded",
+"clips": [
+1072
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is different in the throat when we speak very quietly?",
+"type": "reworded",
+"clips": [
+1074
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which Slavic language changes its final consonants?",
+"type": "reworded",
+"clips": [
+1081
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What do all the consonants that change at the end of Polish words have in common?",
+"type": "reworded",
+"clips": [
+1083
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Why can some consonants be stretched out but others not?",
+"type": "reworded",
+"clips": [
+1084
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How do linguists sort consonants into a table?",
+"type": "reworded",
+"clips": [
+1092
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which consonant becomes impossible when my nostrils are pinched?",
+"type": "reworded",
+"clips": [
+1095
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How does air escape through the nose instead of the mouth?",
+"type": "reworded",
+"clips": [
+1096
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Are there words anywhere that begin with ng?",
+"type": "reworded",
+"clips": [
+1100
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which consonant is like extinguishing a flame?",
+"type": "reworded",
+"clips": [
+1103
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How should a learner pronounce Fuji properly?",
+"type": "reworded",
+"clips": [
+1104
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which consonant do Germans use that we lack, as in a famous composer?",
+"type": "reworded",
+"clips": [
+1106
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which consonant is made by touching the teeth instead of the ridge behind them?",
+"type": "reworded",
+"clips": [
+1114
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What does the name of that Alaskan language mean?",
+"type": "reworded",
+"clips": [
+1124
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How is the French r made?",
+"type": "reworded",
+"clips": [
+1125
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which deep throat consonants exist in North Africa and the Middle East?",
+"type": "reworded",
+"clips": [
+1128
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "Which consonants are really sped up vowels?",
+"type": "reworded",
+"clips": [
+1132
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "How do you teach someone to stop pursing their mouth?",
+"type": "reworded",
+"clips": [
+1147
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "For which vowels does the tongue move backwards?",
+"type": "reworded",
+"clips": [
+1149
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What is the neutral vowel in the middle of the mouth called?",
+"type": "reworded",
+"clips": [
+1159
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "What should I have read before the first class on electricity?",
+"type": "reworded",
+"clips": [
+1167
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What period of history does this part of the course start with?",
+"type": "reworded",
+"clips": [
+1170
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Would people in the past believe what we say about matter now?",
+"type": "reworded",
+"clips": [
+1176
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How old is the job title for people who do research on nature?",
+"type": "reworded",
+"clips": [
+1179
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Who is the self made hero of 19th century electricity research?",
+"type": "reworded",
+"clips": [
+1184
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Who was promoted to lead the London lab after his boss left?",
+"type": "reworded",
+"clips": [
+1188
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Did faith influence ideas about the unity of nature?",
+"type": "reworded",
+"clips": [
+1189
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why did ordinary people go to hear talks about science?",
+"type": "reworded",
+"clips": [
+1193
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How did researchers share their findings before modern publishing?",
+"type": "reworded",
+"clips": [
+1194
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Were there conferences for researchers back then?",
+"type": "reworded",
+"clips": [
+1195
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why couldn't light just move through empty space?",
+"type": "reworded",
+"clips": [
+1200
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Do the imaginary lines spread out with distance?",
+"type": "reworded",
+"clips": [
+1207
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How do spreading lines lead to a force that drops with distance squared?",
+"type": "reworded",
+"clips": [
+1208
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Which experiment showed that magnets can twist light?",
+"type": "reworded",
+"clips": [
+1214
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How can one object influence another without acting on it from afar?",
+"type": "reworded",
+"clips": [
+1218
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why did countries want to invest in telegraphs?",
+"type": "reworded",
+"clips": [
+1223
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Was the great experimenter good at calculations?",
+"type": "reworded",
+"clips": [
+1225
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Did the theorists also work on practical projects?",
+"type": "reworded",
+"clips": [
+1229
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What kind of quantity has a size but does not point anywhere?",
+"type": "reworded",
+"clips": [
+1236
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Which mathematical tool was created by a student for fun?",
+"type": "reworded",
+"clips": [
+1242
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "If heat and electricity share equations, do they share a physical cause?",
+"type": "reworded",
+"clips": [
+1244
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What did the British lecturer tell his American listeners?",
+"type": "reworded",
+"clips": [
+1245
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Did people believe that everything could be explained by machines and springs?",
+"type": "reworded",
+"clips": [
+1247
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "How did the model made of wheels and belts pass on a push?",
+"type": "reworded",
+"clips": [
+1251
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Did the followers believe in the model literally?",
+"type": "reworded",
+"clips": [
+1263
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Why do textbooks use a different Greek letter than the original?",
+"type": "reworded",
+"clips": [
+1268
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Did they invent a name for something whose nature was a mystery?",
+"type": "reworded",
+"clips": [
+1273
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Do we have a modern idea that is just as vague as that old substance?",
+"type": "reworded",
+"clips": [
+1274
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "Who complained that gravity sounded like magic?",
+"type": "reworded",
+"clips": [
+1279
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "When did physicists become relaxed about instant influence?",
+"type": "reworded",
+"clips": [
+1283
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "What is the plan for today's class on decision making?",
+"type": "reworded",
+"clips": [
+1403
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Can this framework handle smooth movements, such as swimming robots?",
+"type": "reworded",
+"clips": [
+1406
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What is the simplest decision task, where one choice gives one payoff and then it is over?",
+"type": "reworded",
+"clips": [
+1407
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Do I need the full history to predict where I go next?",
+"type": "reworded",
+"clips": [
+1410
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do I deal with an environment whose rules drift?",
+"type": "reworded",
+"clips": [
+1422
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do we attach a notion of good and bad to a random sequence?",
+"type": "reworded",
+"clips": [
+1424
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Does the payoff at a moment include what comes later?",
+"type": "reworded",
+"clips": [
+1425
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Why isn't the payoff of a single step enough?",
+"type": "reworded",
+"clips": [
+1427
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Why should far away payoffs count less?",
+"type": "reworded",
+"clips": [
+1432
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Do living creatures prefer getting something now over later?",
+"type": "reworded",
+"clips": [
+1436
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Can you compute a few example totals when each step counts half as much?",
+"type": "reworded",
+"clips": [
+1442
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do I judge a situation by what I get now plus where I land?",
+"type": "reworded",
+"clips": [
+1451
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How can a long sum be rewritten as its first term plus a smaller version of itself?",
+"type": "reworded",
+"clips": [
+1452
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Why can an average of an average be simplified in the derivation?",
+"type": "reworded",
+"clips": [
+1453
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Is there a compact form of the value equation for everything at once?",
+"type": "reworded",
+"clips": [
+1464
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "When is it feasible to get the values by direct linear algebra instead of iterating?",
+"type": "reworded",
+"clips": [
+1469
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How does having choices affect where you end up?",
+"type": "reworded",
+"clips": [
+1472
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What happens if the student goes drinking?",
+"type": "reworded",
+"clips": [
+1475
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Why does a behavior rule only need to look at the current situation?",
+"type": "reworded",
+"clips": [
+1478
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do I evaluate one particular move from where I stand?",
+"type": "reworded",
+"clips": [
+1492
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Can the quality of a move be defined in terms of the quality of later moves?",
+"type": "reworded",
+"clips": [
+1496
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do you compare two behaviors if each is better in different situations?",
+"type": "reworded",
+"clips": [
+1525
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Could two different behaviors be equally good?",
+"type": "reworded",
+"clips": [
+1527
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What if my model of the world is wrong?",
+"type": "reworded",
+"clips": [
+1547
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Can my beliefs about the world be included in the description of my situation?",
+"type": "reworded",
+"clips": [
+1548
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What if I care about avoiding bad luck and not only about the average?",
+"type": "reworded",
+"clips": [
+1550
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "How do we define goals so that the agent does what people really intend?",
+"type": "reworded",
+"clips": [
+1559
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "What if the task never ends and I do not want to favor the near future?",
+"type": "reworded",
+"clips": [
+1562
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "Do we have to agree on the names we use for our lists of work?",
+"type": "reworded",
+"clips": [
+1928
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Does agile value people more than procedures?",
+"type": "reworded",
+"clips": [
+1930
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Which cute animal photo shows that everyone suffers when one member falls?",
+"type": "reworded",
+"clips": [
+1931
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What is the rhyming model for how groups mature?",
+"type": "reworded",
+"clips": [
+1934
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "When are new groups polite but unproductive?",
+"type": "reworded",
+"clips": [
+1935
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "When do people begin to push back at each other?",
+"type": "reworded",
+"clips": [
+1936
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What are the signs of a group that runs itself smoothly?",
+"type": "reworded",
+"clips": [
+1938
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Is it realistic for a course project group to reach the top level before the course is over?",
+"type": "reworded",
+"clips": [
+1939
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Why did so few people speak up when asked about conflict?",
+"type": "reworded",
+"clips": [
+1942
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Did a heated brainstorm help somebody narrow down their concept?",
+"type": "reworded",
+"clips": [
+1948
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Is it okay if a member is not interested in talking about gameplay?",
+"type": "reworded",
+"clips": [
+1950
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Is there a recipe for getting a quiet person involved?",
+"type": "reworded",
+"clips": [
+1952
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Does belonging to a group boost confidence?",
+"type": "reworded",
+"clips": [
+1954
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Is it better to volunteer for work than to be told what to do?",
+"type": "reworded",
+"clips": [
+1955
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Does it matter if I have already worked with these people?",
+"type": "reworded",
+"clips": [
+1959
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Why are chat channels with a history better than messages in inboxes?",
+"type": "reworded",
+"clips": [
+1965
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What was the most important habit in groups spread over different places?",
+"type": "reworded",
+"clips": [
+1967
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How do remote workers stay in touch throughout a long week?",
+"type": "reworded",
+"clips": [
+1968
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What does each person report every morning?",
+"type": "reworded",
+"clips": [
+1969
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Can ten people get through a status meeting in a few minutes?",
+"type": "reworded",
+"clips": [
+1970
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How can we plan joint sessions around important deadlines?",
+"type": "reworded",
+"clips": [
+1971
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "What is the meeting where we look back at how we worked?",
+"type": "reworded",
+"clips": [
+1975
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "How long should our iterations be, and when should we meet?",
+"type": "reworded",
+"clips": [
+1977
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "Are pattern notations and state machines equally powerful?",
+"type": "reworded",
+"clips": [
+1982
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What did we manage to prove before, and where did we get stuck?",
+"type": "reworded",
+"clips": [
+1984
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What should a combined machine do with a string made of one word followed by another?",
+"type": "reworded",
+"clips": [
+1986
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Can this kind of machine have no legal move at all, or several?",
+"type": "reworded",
+"clips": [
+1992
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Is moving without reading a symbol a core feature or just handy?",
+"type": "reworded",
+"clips": [
+1993
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What if different guesses of the machine disagree about the answer?",
+"type": "reworded",
+"clips": [
+1994
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Which places could we be in at once after the same letter appears twice?",
+"type": "reworded",
+"clips": [
+2002
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Can you walk through a three letter string on the sample machine?",
+"type": "reworded",
+"clips": [
+2003
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What is the mathematical description of a machine that can guess?",
+"type": "reworded",
+"clips": [
+2011
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Can guessing be understood as making copies of a process that run at the same time?",
+"type": "reworded",
+"clips": [
+2016
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Does the ability to guess add any real power?",
+"type": "reworded",
+"clips": [
+2021
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do you work out the following set of possibilities in the construction?",
+"type": "reworded",
+"clips": [
+2028
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Which sets count as success in the new deterministic machine?",
+"type": "reworded",
+"clips": [
+2029
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What is an easier way to show that joining two languages with or stays regular?",
+"type": "reworded",
+"clips": [
+2034
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do I merge two machines so that either one can say yes?",
+"type": "reworded",
+"clips": [
+2035
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How can one machine follow two others at the same time?",
+"type": "reworded",
+"clips": [
+2037
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do we wire two machines one after the other?",
+"type": "reworded",
+"clips": [
+2041
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Why does it help that the jump to the second machine is optional?",
+"type": "reworded",
+"clips": [
+2043
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How can a machine find the right place to cut a word in two?",
+"type": "reworded",
+"clips": [
+2045
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "When does a word belong to the set of repeated pieces?",
+"type": "reworded",
+"clips": [
+2048
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What should happen each time the inner machine says yes while looking for repeats?",
+"type": "reworded",
+"clips": [
+2050
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do you know whether to end a piece now or wait for a longer one?",
+"type": "reworded",
+"clips": [
+2051
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "After a success, may the machine go on or begin again?",
+"type": "reworded",
+"clips": [
+2052
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What goes wrong when there are zero repetitions?",
+"type": "reworded",
+"clips": [
+2053
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "Why add one extra place to begin that is never visited again?",
+"type": "reworded",
+"clips": [
+2056
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "What are the simplest patterns, and how are bigger ones made from them?",
+"type": "reworded",
+"clips": [
+2061
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How can a two letter word be recognized by gluing together two tiny machines?",
+"type": "reworded",
+"clips": [
+2068
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "How do we finish turning the sample pattern into a machine?",
+"type": "reworded",
+"clips": [
+2071
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the chart that is one flat box of emissions against population",
+"type": "on screen",
+"clips": [
+250
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the line graph of yearly CO2 shooting up with a label for the year 2000",
+"type": "on screen",
+"clips": [
+251
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the chart of many colored bars with country names written at an angle",
+"type": "on screen",
+"clips": [
+254
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the horizontal bar chart ranking countries by total CO2 since 1850",
+"type": "on screen",
+"clips": [
+257
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the short bullet list about building numerical literacy",
+"type": "on screen",
+"clips": [
+258,
+259,
+260
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the three red and blue area charts for Africa, Asia and Europe",
+"type": "on screen",
+"clips": [
+264,
+265
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the red and blue population charts for Latin America, North America and Oceania",
+"type": "on screen",
+"clips": [
+266
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the reading list with the Massachusetts climate law and the Inflation Reduction Act",
+"type": "on screen",
+"clips": [
+267,
+268
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the reading list with Bill Gates and the article on racist energy",
+"type": "on screen",
+"clips": [
+271,
+272,
+274
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the slide that lists scale, scope, speed, relevance and role",
+"type": "on screen",
+"clips": [
+278,
+280
+],
+"lecture": "cities_climate",
+"split": "test"
+},
+{
+"question": "the picture of a self driving car and a traffic light",
+"type": "on screen",
+"clips": [
+404
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the row of blue circles with petrol pumps above some of them",
+"type": "on screen",
+"clips": [
+415
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the arrows showing one straight timeline and one that splits into several",
+"type": "on screen",
+"clips": [
+420
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the blue circles where only the very next one is marked p",
+"type": "on screen",
+"clips": [
+440,
+441
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the chain of blue circles where p becomes true at some later one",
+"type": "on screen",
+"clips": [
+443,
+444,
+445,
+446,
+447
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the matching exercise with three rows of circles and question marks",
+"type": "on screen",
+"clips": [
+449,
+450,
+451,
+452,
+453,
+454
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the table that translates each temporal operator into PDDL3 syntax",
+"type": "on screen",
+"clips": [
+469,
+470,
+471
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the state machine for a clock that goes tick tock",
+"type": "on screen",
+"clips": [
+480,
+481,
+482
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the small automaton with two circles and a loop labelled true",
+"type": "on screen",
+"clips": [
+483,
+484,
+485,
+486
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the page of pseudocode for the progression algorithm",
+"type": "on screen",
+"clips": [
+492
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the slide comparing the classical planning problem with the one that has preferences",
+"type": "on screen",
+"clips": [
+500
+],
+"lecture": "cognitive_robotics",
+"split": "val"
+},
+{
+"question": "the green title slide",
+"type": "on screen",
+"clips": [
+517
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the drawing of an eye next to an old sketch and a man with an antique camera",
+"type": "on screen",
+"clips": [
+518
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the black and white photo of an unmade bed with a landscape projected on the wall",
+"type": "on screen",
+"clips": [
+520
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the two box drawings of a physical and a mathematical camera with a green figure",
+"type": "on screen",
+"clips": [
+521,
+522,
+523,
+524
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the row of lenses, cameras and a phone under two cubes",
+"type": "on screen",
+"clips": [
+525,
+526,
+527,
+528,
+529
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the two photos of a yellow building taken from different distances",
+"type": "on screen",
+"clips": [
+530,
+531,
+532
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the ray diagram where the point and its image have the same x",
+"type": "on screen",
+"clips": [
+533,
+534,
+535,
+536,
+537
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the slide with a small matrix of ones and zeros that drops z",
+"type": "on screen",
+"clips": [
+538,
+539
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the slide with a matrix that scales meters to pixels",
+"type": "on screen",
+"clips": [
+540,
+541
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the ray diagram with the focal length and similar triangles",
+"type": "on screen",
+"clips": [
+542,
+543,
+544,
+545,
+546,
+547
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the slide that divides by z using homogeneous coordinates",
+"type": "on screen",
+"clips": [
+548,
+549,
+550,
+551,
+552,
+553
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the calibration matrix with entries in red",
+"type": "on screen",
+"clips": [
+557,
+558,
+559,
+560,
+561
+],
+"lecture": "computer_vision",
+"split": "test"
+},
+{
+"question": "the black agenda slide listing key addition, hash trees and swaps",
+"type": "on screen",
+"clips": [
+662
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the diagram of a funding transaction with two states splitting ten coins between Alice and Bob",
+"type": "on screen",
+"clips": [
+666,
+667,
+668,
+685
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the slide full of Bitcoin opcodes for the shorter script",
+"type": "on screen",
+"clips": [
+675,
+676,
+677,
+678,
+679,
+681,
+682,
+683
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the slide saying 32 bytes each is not great for scaling",
+"type": "on screen",
+"clips": [
+684
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the binary tree of numbered boxes with left and right children made by hashing",
+"type": "on screen",
+"clips": [
+689,
+690
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the joke that exchanges say give us all your coins and then ask for them back",
+"type": "on screen",
+"clips": [
+694,
+695,
+696
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the slide that says you get coin A only if I get coin B",
+"type": "on screen",
+"clips": [
+698
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the drawing with yellow and green arrows between Alice and Bob labelled DOGE and VTC",
+"type": "on screen",
+"clips": [
+708,
+709,
+710,
+711,
+712,
+713,
+714,
+715,
+716,
+718,
+719,
+720,
+721,
+722,
+732
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the list of trading models starting with a central order book where the exchange keeps the spread",
+"type": "on screen",
+"clips": [
+727,
+728,
+729
+],
+"lecture": "cryptocurrency",
+"split": "test"
+},
+{
+"question": "the plot of a parabola with a straight green line showing which way to move",
+"type": "on screen",
+"clips": [
+764,
+765
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the two charts where the gradient norm keeps rising while the error falls",
+"type": "on screen",
+"clips": [
+768,
+769,
+770
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the 3D surface shaped like a horse saddle",
+"type": "on screen",
+"clips": [
+776,
+777
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "three small plots side by side of a function bending down, straight and bending up",
+"type": "on screen",
+"clips": [
+778,
+779,
+780,
+781,
+782,
+788
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the Python code where adding 1 to an array changes the argmax",
+"type": "on screen",
+"clips": [
+811,
+812
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the slide listing when the exponential gets too big or too small, with the number 89",
+"type": "on screen",
+"clips": [
+815,
+816,
+817
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the list of dangers for logarithms and square roots of zero or negative numbers",
+"type": "on screen",
+"clips": [
+821
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the slide asking which of two ways to add epsilon to the standard deviation is better",
+"type": "on screen",
+"clips": [
+823,
+824,
+826,
+827
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the naive TensorFlow line that takes the log of a sum of exponentials",
+"type": "on screen",
+"clips": [
+828,
+829
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the slide with advice on using the built in sigmoid",
+"type": "on screen",
+"clips": [
+838
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the list of tips about logits and probabilities for the classification loss",
+"type": "on screen",
+"clips": [
+839,
+840,
+841
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the slide on how to hunt for bugs when the loss gets stuck",
+"type": "on screen",
+"clips": [
+842,
+843,
+844
+],
+"lecture": "deep_learning",
+"split": "val"
+},
+{
+"question": "the head diagram with the tongue against the soft part at the back of the mouth",
+"type": "on screen",
+"clips": [
+1059
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the table of Polish nouns with the last letter changing",
+"type": "on screen",
+"clips": [
+1082,
+1086
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the slide that explains what separates stops from fricatives",
+"type": "on screen",
+"clips": [
+1087
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "two mouth drawings side by side comparing T and D with N",
+"type": "on screen",
+"clips": [
+1096,
+1097
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the consonant table with red question marks in the empty cells",
+"type": "on screen",
+"clips": [
+1102,
+1108
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the consonant table where the gaps are filled in with red symbols",
+"type": "on screen",
+"clips": [
+1112,
+1117
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the throat drawing with a green arrow for a constriction near the back wall",
+"type": "on screen",
+"clips": [
+1127
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the slide defining approximants, glides, liquids and affricates",
+"type": "on screen",
+"clips": [
+1129
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the biggest consonant chart with extra red columns for glides and liquids",
+"type": "on screen",
+"clips": [
+1139
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the slide with the words heat, hate and hat",
+"type": "on screen",
+"clips": [
+1144
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the vowel table with front and back columns and words like hood and hot",
+"type": "on screen",
+"clips": [
+1149,
+1151,
+1152
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the reading practice with sentences in phonetic symbols",
+"type": "on screen",
+"clips": [
+1165
+],
+"lecture": "phonetics",
+"split": "test"
+},
+{
+"question": "the old engravings of a laboratory and a crowded lecture hall",
+"type": "on screen",
+"clips": [
+1188,
+1189,
+1190,
+1191,
+1192,
+1193,
+1194,
+1195
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the photo of an antique compass device with a wooden base",
+"type": "on screen",
+"clips": [
+1202,
+1203,
+1204
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the red and blue dots with arrows pointing out and in, next to a force equation",
+"type": "on screen",
+"clips": [
+1205,
+1206,
+1207,
+1208
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the pink cylinder with a wave twisting as it passes through",
+"type": "on screen",
+"clips": [
+1212,
+1213,
+1214,
+1215
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the text only slide that sums up Faraday's life and ideas",
+"type": "on screen",
+"clips": [
+1216,
+1217,
+1218
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the old photo of Cambridge University buildings",
+"type": "on screen",
+"clips": [
+1225,
+1226,
+1227,
+1228
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the antique world map",
+"type": "on screen",
+"clips": [
+1229,
+1230,
+1231
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the book cover called Energy and Empire next to two boxes of equations",
+"type": "on screen",
+"clips": [
+1239,
+1240
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the photo of a bowl of red jelly",
+"type": "on screen",
+"clips": [
+1244,
+1245,
+1246
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the slide with two quotes from pages 157 and 164 of Maxwell",
+"type": "on screen",
+"clips": [
+1251,
+1252
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the yellowed title page of a book about modern views of electricity",
+"type": "on screen",
+"clips": [
+1253,
+1254,
+1255
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the drawing of a wave with perpendicular parts and a quote in a red box",
+"type": "on screen",
+"clips": [
+1256,
+1257,
+1258
+],
+"lecture": "physics",
+"split": "test"
+},
+{
+"question": "the definition of the return as a sum with gamma, near sighted versus far sighted",
+"type": "on screen",
+"clips": [
+1428,
+1429,
+1430,
+1431,
+1445
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the bullet list of reasons for discounting",
+"type": "on screen",
+"clips": [
+1432,
+1433,
+1434,
+1435,
+1436,
+1437,
+1438
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the formal tuple that defines an MDP with the action parts in red",
+"type": "on screen",
+"clips": [
+1471,
+1472,
+1473,
+1508,
+1509
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the graph with circles and arrows for Facebook, study, sleep and pub",
+"type": "on screen",
+"clips": [
+1474,
+1475,
+1486,
+1498,
+1499,
+1500,
+1501,
+1505,
+1506,
+1507,
+1510,
+1515,
+1516,
+1517,
+1518,
+1519,
+1520,
+1521,
+1522,
+1530,
+1531,
+1532,
+1541,
+1542
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the slide with averaged transition and reward matrices under a policy",
+"type": "on screen",
+"clips": [
+1480,
+1481,
+1482
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the two definitions of the state value and the action value functions",
+"type": "on screen",
+"clips": [
+1483,
+1484,
+1485
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the two equations that split both value functions into reward plus next value",
+"type": "on screen",
+"clips": [
+1487,
+1488,
+1489
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the student graph where the number 7.4 is worked out in red",
+"type": "on screen",
+"clips": [
+1498,
+1499,
+1500,
+1501,
+1505,
+1506,
+1507
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the definition of the optimal value functions with a maximum over policies",
+"type": "on screen",
+"clips": [
+1504,
+1511,
+1512,
+1513,
+1514
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the small tree diagram that goes from an action to the next states for the optimal q",
+"type": "on screen",
+"clips": [
+1536,
+1537
+],
+"lecture": "reinforcement_learning",
+"split": "test"
+},
+{
+"question": "the review slide listing transparency, inspection and adaptation",
+"type": "on screen",
+"clips": [
+1927
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "the slide about distributed teams asking what has worked for you so far",
+"type": "on screen",
+"clips": [
+1961
+],
+"lecture": "game_design",
+"split": "val"
+},
+{
+"question": "the first slide with what was covered last time and what is planned for today",
+"type": "on screen",
+"clips": [
+1983
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "two bubbles with states merged into one larger bubble, with a note that a new concept is needed",
+"type": "on screen",
+"clips": [
+1985,
+1986,
+1987,
+1988,
+1989
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the automaton drawing with a quiz about the input aab",
+"type": "on screen",
+"clips": [
+1990,
+1991,
+1992,
+1993,
+1994,
+1995,
+1996,
+1997,
+1998,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the slide with three ways to think about guessing: computational, mathematical and magical",
+"type": "on screen",
+"clips": [
+2011,
+2012,
+2013,
+2014,
+2015,
+2016,
+2017,
+2018,
+2019
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the quiz asking whether the new machine has 2n, n squared or 2 to the n states",
+"type": "on screen",
+"clips": [
+2020,
+2021,
+2022,
+2023,
+2024,
+2025,
+2026,
+2027,
+2028,
+2029,
+2030,
+2031
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the diagram of one new start state pointing into two machines stacked on top of each other",
+"type": "on screen",
+"clips": [
+2033,
+2034,
+2035,
+2036,
+2037,
+2038,
+2039,
+2040
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the picture of two machines side by side joined by empty string arrows",
+"type": "on screen",
+"clips": [
+2041,
+2042,
+2043,
+2044,
+2045,
+2046
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the quiz asking how many states the star construction needs",
+"type": "on screen",
+"clips": [
+2047,
+2048,
+2049,
+2050,
+2051,
+2052,
+2053,
+2054,
+2055,
+2056,
+2057,
+2058
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the tiny automata built step by step for a pattern with a star",
+"type": "on screen",
+"clips": [
+2059,
+2060,
+2061,
+2062,
+2063,
+2064,
+2065,
+2066,
+2067,
+2068,
+2069,
+2070,
+2071
+],
+"lecture": "theory_of_computation",
+"split": "test"
+},
+{
+"question": "the poll asking which recitation time students will attend",
+"type": "on screen",
+"clips": [
+2072
+],
+"lecture": "theory_of_computation",
+"split": "test"
+}
+]

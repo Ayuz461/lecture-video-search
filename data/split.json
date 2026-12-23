@@ -1,0 +1,28 @@
+{
+ "train": [
+  "ml_for_health",
+  "solar_resource",
+  "sensory_systems",
+  "psychology",
+  "breakthrough_products",
+  "short_range",
+  "numerics",
+  "cities_decarbonization",
+  "climate_policy",
+  "image_processing"
+ ],
+ "val": [
+  "deep_learning",
+  "cognitive_robotics",
+  "game_design"
+ ],
+ "test": [
+  "theory_of_computation",
+  "cryptocurrency",
+  "reinforcement_learning",
+  "cities_climate",
+  "physics",
+  "phonetics",
+  "computer_vision"
+ ]
+}
